@@ -4,7 +4,7 @@
 |:--|:--|
 | [**SocialIntel**](https://socialintel.io) | Dataset marketplace with 100+ social media sources and custom datasets delivered in 1-3 days |
 | [**PulseAggregator**](https://pulseaggregator.com) | Live news aggregation platform covering 15,000+ sources, built with Next.js |
-| [**FinPull**](https://finpull.app) | Unified trading dashboard for stocks, forex, crypto and futures, with explicit latency labeling |
+| [**FinPull**](https://finpull.app) | Market context for traders, analysts and AI agents. Source and delay shown on every price. |
 
 ## Tech Stack
 
