@@ -38,6 +38,15 @@ Each project has a full write-up in its repository, and a pretrained model on Hu
 | **Spotify Mood Ring** | How the mood of popular music shifts across years and genres | [Code](https://github.com/hexsyro/spotify-mood-ring) · [Notebook](https://www.kaggle.com/code/hexsyro/spotify-mood-ring) |
 | **Gym Class Heroes** | What predicts workout performance, explored through statistical plots | [Code](https://github.com/hexsyro/gym-class-heroes) · [Notebook](https://www.kaggle.com/code/hexsyro/gym-class-heroes) |
 
+### First Project -> [Goodreads Quote Scraper](https://github.com/hexsyro/Goodreads-quote-scraper)
+> A Python web scraper that extracts quotes from Goodreads and saves them to CSV format.
+> 
+### Hobby Project -> [Phonq](https://github.com/hexsyro/Phonq)
+> A open source music platform that specified in Phonk genre music
+>
+### Latest Project -> [Diamond Price API](https://github.com/hexsyro/diamond-price-api)
+> A validated, API-key-protected prediction service for estimating diamond prices from their physical attributes.
+
 ---
 
 ## Tech Stack
