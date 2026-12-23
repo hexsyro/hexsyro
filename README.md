@@ -27,7 +27,7 @@ Each project has a full write-up in its repository, and a pretrained model on Hu
 | Project | What it shows | Links |
 |:--|:--|:--|
 | **Late-Delivery Batch Predictor** | Rerun-safe batch predictions from PostgreSQL, with validation, run logs and scheduling | [Code](https://github.com/hexsyro/late-delivery-batch-predictor) · [Model](https://huggingface.co/hexsyro/late-delivery-model) |
-| **Diamond Price API** | FastAPI prediction service with input validation, API-key auth, tests and Docker | [Code](https://github.com/hexsyro/diamond-price-api) · [Model](https://huggingface.co/hexsyro/diamond-price-model) |
+| **Diamond Price API** | FastAPI prediction service with input validation, API-key auth, tests and Docker | [Code](https://github.com/hexsyro/diamond-price-api) · [Model](https://huggingface.co/hexsyro/diamond-price-model) · [Developing Timelapse](https://www.youtube.com/watch?v=TCdO8lpeYqo) |
 
 ## Data Analysis Projects
 
@@ -53,3 +53,12 @@ Each project has a full write-up in its repository, and a pretrained model on Hu
 ## Get in Touch
 
 Open to freelance work and collaboration. The quickest way to reach me is on X - [@hexsyro](https://x.com/hexsyro)
+
+
+### My Coding Playlist
+
+<a href="https://open.spotify.com/playlist/0ts6FcYHuLANOyuE2haPpx?si=8AiBjOaHQUuBQcA1oTd7nA">
+  <img src="https://spotifycdn.com" alt="DARK UNDERGROUND - Spotify Playlist" width="220" />
+</a>
+
+**[DARK UNDERGROUND](https://open.spotify.com/playlist/0ts6FcYHuLANOyuE2haPpx?si=8AiBjOaHQUuBQcA1oTd7nA)** · *hexsyro*
