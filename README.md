@@ -1,4 +1,4 @@
-## Products
+### Products
 
 Source code is private. These are live products I build and operate.
 
@@ -8,7 +8,7 @@ Source code is private. These are live products I build and operate.
 | [**PulseAggregator**](https://pulseaggregator.com) | Live news aggregation platform covering 15,000+ sources, built with Next.js |
 | [**FinPull**](https://finpull.app) | Market context for traders, analysts and AI agents. Source and delay shown on every price. |
 
-## Machine Learning Projects
+### Machine Learning Projects
 
 Each project has a full write-up in its repository, and a pretrained model on Hugging Face where noted.
 
@@ -20,14 +20,14 @@ Each project has a full write-up in its repository, and a pretrained model on Hu
 | **Complaint Triage** | TF-IDF and LinearSVC that route consumer complaints into 10 product categories | [Code](https://github.com/hexsyro/complaint-triage) · [Model](https://huggingface.co/hexsyro/complaint-triage-model) |
 | **Kaggle Dress Rehearsal** | Cross-validation, three tuning strategies and a leaderboard-overfitting simulation | [Code](https://github.com/hexsyro/kaggle-dress-rehearsal) · [Notebook](https://www.kaggle.com/code/hexsyro/kaggle-dress-rehearsal) |
 
-## Production ML
+### Production ML
 
 | Project | What it shows | Links |
 |:--|:--|:--|
 | **Late-Delivery Batch Predictor** | Rerun-safe batch predictions from PostgreSQL, with validation, run logs and scheduling | [Code](https://github.com/hexsyro/late-delivery-batch-predictor) · [Model](https://huggingface.co/hexsyro/late-delivery-model) |
 | **Diamond Price API** | FastAPI prediction service with input validation, API-key auth, tests and Docker | [Code](https://github.com/hexsyro/diamond-price-api) · [Model](https://huggingface.co/hexsyro/diamond-price-model) · [Developing Timelapse](https://www.youtube.com/watch?v=TCdO8lpeYqo) |
 
-## Data Analysis Projects
+### Data Analysis Projects
 
 | Project | What it shows | Links |
 |:--|:--|:--|
@@ -36,18 +36,18 @@ Each project has a full write-up in its repository, and a pretrained model on Hu
 | **Spotify Mood Ring** | How the mood of popular music shifts across years and genres | [Code](https://github.com/hexsyro/spotify-mood-ring) · [Notebook](https://www.kaggle.com/code/hexsyro/spotify-mood-ring) |
 | **Gym Class Heroes** | What predicts workout performance, explored through statistical plots | [Code](https://github.com/hexsyro/gym-class-heroes) · [Notebook](https://www.kaggle.com/code/hexsyro/gym-class-heroes) |
 
-### First Project -> [Goodreads Quote Scraper](https://github.com/hexsyro/Goodreads-quote-scraper)
+#### First Project -> [Goodreads Quote Scraper](https://github.com/hexsyro/Goodreads-quote-scraper)
 > A Python web scraper that extracts quotes from Goodreads and saves them to CSV format.
 > 
-### Hobby Project -> [Phonq](https://github.com/hexsyro/Phonq)
+#### Hobby Project -> [Phonq](https://github.com/hexsyro/Phonq)
 > A open source music platform that specified in Phonk genre music
 >
-### Latest Project -> [Diamond Price API](https://github.com/hexsyro/diamond-price-api)
+#### Latest Project -> [Diamond Price API](https://github.com/hexsyro/diamond-price-api)
 > A validated, API-key-protected prediction service for estimating diamond prices from their physical attributes.
 
 ---
 
-## Tech Stack
+### Tech Stack
 
 | Area | Tools |
 |:--|:--|
@@ -57,9 +57,9 @@ Each project has a full write-up in its repository, and a pretrained model on Hu
 
 ---
 
-## Get in Touch
+### Get in Touch
 
 Open to freelance work and collaboration. The quickest way to reach me is on X - [@hexsyro](https://x.com/hexsyro)
 
 
-### My Coding Playlist -> [DARK UNDERGROUND](https://open.spotify.com/playlist/0ts6FcYHuLANOyuE2haPpx?si=8AiBjOaHQUuBQcA1oTd7nA)
+#### My Coding Playlist -> [DARK UNDERGROUND](https://open.spotify.com/playlist/0ts6FcYHuLANOyuE2haPpx?si=8AiBjOaHQUuBQcA1oTd7nA)
