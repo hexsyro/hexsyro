@@ -55,6 +55,4 @@ Each project has a full write-up in its repository, and a pretrained model on Hu
 Open to freelance work and collaboration. The quickest way to reach me is on X - [@hexsyro](https://x.com/hexsyro)
 
 
-### My Coding Playlist
-
-[DARK UNDERGROUND](https://open.spotify.com/playlist/0ts6FcYHuLANOyuE2haPpx?si=8AiBjOaHQUuBQcA1oTd7nA)
+### My Coding Playlist -> [DARK UNDERGROUND](https://open.spotify.com/playlist/0ts6FcYHuLANOyuE2haPpx?si=8AiBjOaHQUuBQcA1oTd7nA)
