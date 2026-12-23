@@ -57,8 +57,4 @@ Open to freelance work and collaboration. The quickest way to reach me is on X -
 
 ### My Coding Playlist
 
-<a href="https://open.spotify.com/playlist/0ts6FcYHuLANOyuE2haPpx?si=8AiBjOaHQUuBQcA1oTd7nA">
-  <img src="https://spotifycdn.com" alt="DARK UNDERGROUND - Spotify Playlist" width="220" />
-</a>
-
-**[DARK UNDERGROUND](https://open.spotify.com/playlist/0ts6FcYHuLANOyuE2haPpx?si=8AiBjOaHQUuBQcA1oTd7nA)** · *hexsyro*
+[DARK UNDERGROUND](https://open.spotify.com/playlist/0ts6FcYHuLANOyuE2haPpx?si=8AiBjOaHQUuBQcA1oTd7nA)
