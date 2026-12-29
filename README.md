@@ -18,8 +18,6 @@ Source code is private. These are live products I build and operate.
 | [**PulseAggregator**](https://pulseaggregator.com) | Live news aggregation platform covering 15,000+ sources, built with Next.js |
 | [**FinPull**](https://finpull.app) | Market context for traders, analysts and AI agents. Source and delay shown on every price |
 
-<img src="assets/divider.svg" width="100%" alt="">
-
 ### Projects
 
 Write-ups are in each repository. Models are on Hugging Face and notebooks on Kaggle.
