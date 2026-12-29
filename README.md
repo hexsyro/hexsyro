@@ -1,10 +1,11 @@
 <img src="assets/header.svg" width="100%" alt="Turning data into predictions, shipping production ML systems, building live data products">
 
 <p align="center">
-<a href="https://github.com/hexsyro"><img src="https://img.shields.io/badge/GitHub-hexsyro-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"></a>
-<a href="https://www.kaggle.com/hexsyro"><img src="https://img.shields.io/badge/Kaggle-hexsyro-20BEFF?style=flat-square&logo=kaggle&logoColor=white" alt="Kaggle"></a>
-<a href="https://huggingface.co/hexsyro"><img src="https://img.shields.io/badge/Hugging_Face-hexsyro-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="Hugging Face"></a>
-<a href="https://x.com/hexsyro"><img src="https://img.shields.io/badge/X-@hexsyro-000000?style=flat-square&logo=x&logoColor=white" alt="X"></a>
+<a href="https://www.kaggle.com/hexsyro"><img src="https://img.shields.io/badge/Kaggle-20BEFF?style=flat-square&logo=kaggle&logoColor=white" alt="Kaggle"></a>
+<a href="https://huggingface.co/hexsyro"><img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="Hugging Face"></a>
+<a href="https://x.com/hexsyro"><img src="https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white" alt="X"></a>
+<a href="https://dev.to/hexsyro"><img src="https://img.shields.io/badge/dev.to-0A0A0A?style=flat-square&logo=devdotto&logoColor=white" alt="dev.to"></a>
+<a href="https://www.linkedin.com/in/hexsyro"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 </p>
 
 ### Products
@@ -146,7 +147,7 @@ Write-ups are in each repository. Models are on Hugging Face and notebooks on Ka
 
 ### Contact
 
-Open to freelance work and collaboration. Reach me on X: [@hexsyro](https://x.com/hexsyro)
+Open to freelance work and collaboration. Reach me on [LinkedIn](https://www.linkedin.com/in/hexsyro) or X: [@hexsyro](https://x.com/hexsyro). I also write about these projects on [dev.to](https://dev.to/hexsyro).
 
 <img src="assets/divider.svg" width="100%" alt="">
 
