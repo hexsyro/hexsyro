@@ -1,5 +1,10 @@
+<img src="assets/header.svg" width="100%" alt="Turning data into predictions, shipping production ML systems, building live data products">
+
 <p align="center">
-  <img src="assets/header.svg" width="100%" alt="Animated banner: turning data into predictions, shipping production ML systems, building live data products">
+<a href="https://github.com/hexsyro"><img src="https://img.shields.io/badge/GitHub-hexsyro-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"></a>
+<a href="https://www.kaggle.com/hexsyro"><img src="https://img.shields.io/badge/Kaggle-hexsyro-20BEFF?style=flat-square&logo=kaggle&logoColor=white" alt="Kaggle"></a>
+<a href="https://huggingface.co/hexsyro"><img src="https://img.shields.io/badge/Hugging_Face-hexsyro-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="Hugging Face"></a>
+<a href="https://x.com/hexsyro"><img src="https://img.shields.io/badge/X-@hexsyro-000000?style=flat-square&logo=x&logoColor=white" alt="X"></a>
 </p>
 
 ### Products
@@ -10,13 +15,13 @@ Source code is private. These are live products I build and operate.
 |:--|:--|
 | [**SocialIntel**](https://socialintel.io) | Dataset marketplace with 100+ social media sources and custom datasets delivered in 1-3 days |
 | [**PulseAggregator**](https://pulseaggregator.com) | Live news aggregation platform covering 15,000+ sources, built with Next.js |
-| [**FinPull**](https://finpull.app) | Market context for traders, analysts and AI agents. Source and delay shown on every price. |
+| [**FinPull**](https://finpull.app) | Market context for traders, analysts and AI agents. Source and delay shown on every price |
 
 <img src="assets/divider.svg" width="100%" alt="">
 
 ### Projects
 
-Full write-ups are in each repository. Pretrained models are hosted on Hugging Face and notebooks on Kaggle.
+Write-ups are in each repository. Models are on Hugging Face and notebooks on Kaggle.
 
 <table>
 <tr>
@@ -102,77 +107,49 @@ Full write-ups are in each repository. Pretrained models are hosted on Hugging F
 </tr>
 </table>
 
-<img src="assets/divider.svg" width="100%" alt="">
-
-### Project Previews
+<sub><b>MACHINE LEARNING</b></sub>
 
 <table>
 <tr>
-<td align="center" valign="top" width="33%">
-<a href="https://github.com/hexsyro/churn-boosting-showdown"><img src="https://raw.githubusercontent.com/hexsyro/churn-boosting-showdown/HEAD/outputs/figures/all_libraries_loss.png" alt="Churn Boosting Showdown chart" width="280" height="126"></a><br>
-<b>Churn Boosting Showdown</b><br><sub>Training vs validation loss</sub>
-</td>
-<td align="center" valign="top" width="33%">
-<a href="https://github.com/hexsyro/ride-demand-forecaster"><img src="https://raw.githubusercontent.com/hexsyro/ride-demand-forecaster/HEAD/outputs/figures/rmse_by_stage.png" alt="Ride Demand Forecaster chart" width="280" height="165"></a><br>
-<b>Ride Demand Forecaster</b><br><sub>Test RMSE by data stage</sub>
-</td>
-<td align="center" valign="top" width="33%">
-<a href="https://github.com/hexsyro/loan-default-detective"><img src="https://raw.githubusercontent.com/hexsyro/loan-default-detective/HEAD/outputs/figures/roc_curves.png" alt="Loan Default Detective chart" width="168" height="170"></a><br>
-<b>Loan Default Detective</b><br><sub>ROC curves, six classifiers</sub>
-</td>
+<td align="center" valign="bottom"><a href="https://github.com/hexsyro/churn-boosting-showdown"><img src="https://raw.githubusercontent.com/hexsyro/churn-boosting-showdown/HEAD/outputs/figures/all_libraries_loss.png" alt="Churn chart" width="223" height="100"></a><br><sub>Churn</sub></td>
+<td align="center" valign="bottom"><a href="https://github.com/hexsyro/ride-demand-forecaster"><img src="https://raw.githubusercontent.com/hexsyro/ride-demand-forecaster/HEAD/outputs/figures/rmse_by_stage.png" alt="Ride Demand chart" width="170" height="100"></a><br><sub>Ride Demand</sub></td>
+<td align="center" valign="bottom"><a href="https://github.com/hexsyro/loan-default-detective"><img src="https://raw.githubusercontent.com/hexsyro/loan-default-detective/HEAD/outputs/figures/roc_curves.png" alt="Loan Default chart" width="99" height="100"></a><br><sub>Loan Default</sub></td>
+<td align="center" valign="bottom"><a href="https://github.com/hexsyro/complaint-triage"><img src="https://raw.githubusercontent.com/hexsyro/complaint-triage/HEAD/outputs/figures/confusion_matrix.png" alt="Complaints chart" width="127" height="100"></a><br><sub>Complaints</sub></td>
+<td align="center" valign="bottom"><a href="https://github.com/hexsyro/kaggle-dress-rehearsal"><img src="https://raw.githubusercontent.com/hexsyro/kaggle-dress-rehearsal/HEAD/outputs/figures/leaderboard_probing.png" alt="Dress Rehearsal chart" width="160" height="100"></a><br><sub>Dress Rehearsal</sub></td>
 </tr>
+</table>
+
+<sub><b>DATA ANALYSIS</b></sub>
+
+<table>
 <tr>
-<td align="center" valign="top" width="33%">
-<a href="https://github.com/hexsyro/complaint-triage"><img src="https://raw.githubusercontent.com/hexsyro/complaint-triage/HEAD/outputs/figures/confusion_matrix.png" alt="Complaint Triage chart" width="217" height="170"></a><br>
-<b>Complaint Triage</b><br><sub>Confusion matrix</sub>
-</td>
-<td align="center" valign="top" width="33%">
-<a href="https://github.com/hexsyro/kaggle-dress-rehearsal"><img src="https://raw.githubusercontent.com/hexsyro/kaggle-dress-rehearsal/HEAD/outputs/figures/leaderboard_probing.png" alt="Kaggle Dress Rehearsal chart" width="273" height="170"></a><br>
-<b>Kaggle Dress Rehearsal</b><br><sub>Leaderboard overfitting test</sub>
-</td>
-<td align="center" valign="top" width="33%">
-<a href="https://github.com/hexsyro/neighborhood-pulse"><img src="https://raw.githubusercontent.com/hexsyro/neighborhood-pulse/HEAD/outputs/business_categories.png" alt="Neighborhood Pulse chart" width="272" height="170"></a><br>
-<b>Neighborhood Pulse</b><br><sub>Category mix by city</sub>
-</td>
-</tr>
-<tr>
-<td align="center" valign="top" width="33%">
-<a href="https://github.com/hexsyro/recipe-rescue"><img src="https://raw.githubusercontent.com/hexsyro/recipe-rescue/HEAD/outputs/complexity_rating_by_category.png" alt="Recipe Rescue chart" width="280" height="168"></a><br>
-<b>Recipe Rescue</b><br><sub>Complexity vs rating by category</sub>
-</td>
-<td align="center" valign="top" width="33%">
-<a href="https://github.com/hexsyro/spotify-mood-ring"><img src="https://raw.githubusercontent.com/hexsyro/spotify-mood-ring/HEAD/outputs/valence_by_genre_lines.png" alt="Spotify Mood Ring chart" width="280" height="163"></a><br>
-<b>Spotify Mood Ring</b><br><sub>Valence trend by genre</sub>
-</td>
-<td align="center" valign="top" width="33%">
-<a href="https://github.com/hexsyro/gym-class-heroes"><img src="https://raw.githubusercontent.com/hexsyro/gym-class-heroes/HEAD/outputs/questions/duration_vs_calories_burned.png" alt="Gym Class Heroes chart" width="280" height="168"></a><br>
-<b>Gym Class Heroes</b><br><sub>Duration vs calories burned</sub>
-</td>
+<td align="center" valign="bottom"><a href="https://github.com/hexsyro/neighborhood-pulse"><img src="https://raw.githubusercontent.com/hexsyro/neighborhood-pulse/HEAD/outputs/business_categories.png" alt="Neighborhood Pulse chart" width="160" height="100"></a><br><sub>Neighborhood Pulse</sub></td>
+<td align="center" valign="bottom"><a href="https://github.com/hexsyro/recipe-rescue"><img src="https://raw.githubusercontent.com/hexsyro/recipe-rescue/HEAD/outputs/complexity_rating_by_category.png" alt="Recipe Rescue chart" width="167" height="100"></a><br><sub>Recipe Rescue</sub></td>
+<td align="center" valign="bottom"><a href="https://github.com/hexsyro/spotify-mood-ring"><img src="https://raw.githubusercontent.com/hexsyro/spotify-mood-ring/HEAD/outputs/valence_by_genre_lines.png" alt="Mood Ring chart" width="171" height="100"></a><br><sub>Mood Ring</sub></td>
+<td align="center" valign="bottom"><a href="https://github.com/hexsyro/gym-class-heroes"><img src="https://raw.githubusercontent.com/hexsyro/gym-class-heroes/HEAD/outputs/questions/duration_vs_calories_burned.png" alt="Gym Class Heroes chart" width="167" height="100"></a><br><sub>Gym Class Heroes</sub></td>
 </tr>
 </table>
 
 ### Other Projects
 
-| Project | Description |
-|:--|:--|
-| [**Goodreads Quote Scraper**](https://github.com/hexsyro/Goodreads-quote-scraper) | First project. A Python web scraper that extracts quotes from Goodreads and saves them to CSV |
-| [**Phonq**](https://github.com/hexsyro/Phonq) | Hobby project. An open-source music platform focused on phonk music |
-| [**Diamond Price API**](https://github.com/hexsyro/diamond-price-api) | Latest project. A validated, API-key-protected service that estimates diamond prices from physical attributes |
+[**Goodreads Quote Scraper**](https://github.com/hexsyro/Goodreads-quote-scraper) (first project) · [**Phonq**](https://github.com/hexsyro/Phonq) (open-source phonk music platform) · [**Diamond Price API**](https://github.com/hexsyro/diamond-price-api) (latest)
 
 <img src="assets/divider.svg" width="100%" alt="">
 
 ### Tech Stack
 
-| Area | Tools |
+| | |
 |:--|:--|
 | **Data & ML** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white) ![XGBoost](https://img.shields.io/badge/XGBoost-253858?style=flat-square) ![LightGBM](https://img.shields.io/badge/LightGBM-298438?style=flat-square) ![CatBoost](https://img.shields.io/badge/CatBoost-FFCC00?style=flat-square&logoColor=black) ![Optuna](https://img.shields.io/badge/Optuna-005CAF?style=flat-square) ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square) ![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=flat-square) |
 | **Backend & Data** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white) ![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square&logo=sqlalchemy&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=flat-square&logo=pydantic&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) |
 | **MLOps & DevOps** | ![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white) ![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black) |
 
+### Contact
+
+Open to freelance work and collaboration. Reach me on X: [@hexsyro](https://x.com/hexsyro)
+
 <img src="assets/divider.svg" width="100%" alt="">
 
-### Get in Touch
+### Coding Playlist
 
-Open to freelance work and collaboration. The quickest way to reach me is on X - [@hexsyro](https://x.com/hexsyro)
-
-#### My Coding Playlist -> [DARK UNDERGROUND](https://open.spotify.com/playlist/0ts6FcYHuLANOyuE2haPpx)
+<a href="https://open.spotify.com/playlist/0ts6FcYHuLANOyuE2haPpx"><img src="assets/playlist.svg" width="100%" alt="Coding playlist: Dark Underground. Listen on Spotify"></a>
