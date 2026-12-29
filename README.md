@@ -1,13 +1,5 @@
 <img src="assets/header.svg" width="100%" alt="Turning data into predictions, shipping production ML systems, building live data products">
 
-<p align="center">
-<a href="https://www.kaggle.com/hexsyro"><img src="https://img.shields.io/badge/Kaggle-20BEFF?style=flat-square&logo=kaggle&logoColor=white" alt="Kaggle"></a>
-<a href="https://huggingface.co/hexsyro"><img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="Hugging Face"></a>
-<a href="https://x.com/hexsyro"><img src="https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white" alt="X"></a>
-<a href="https://dev.to/hexsyro"><img src="https://img.shields.io/badge/dev.to-0A0A0A?style=flat-square&logo=devdotto&logoColor=white" alt="dev.to"></a>
-<a href="https://www.linkedin.com/in/hexsyro"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-</p>
-
 ### Products
 
 Source code is private. These are live products I build and operate.
