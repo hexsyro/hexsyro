@@ -123,7 +123,7 @@ Write-ups are in each repository. Models are on Hugging Face and notebooks on Ka
 
 ### Other Projects
 
-[**Goodreads Quote Scraper**](https://github.com/hexsyro/Goodreads-quote-scraper) (first project) · [**Phonq**](https://github.com/hexsyro/Phonq) (open-source phonk music platform) · [**Diamond Price API**](https://github.com/hexsyro/diamond-price-api) (latest)
+[**Goodreads Quote Scraper**](https://github.com/hexsyro/Goodreads-quote-scraper) (first project) · [**Phonq**](https://github.com/hexsyro/Phonq) (hobby project) · [**Diamond Price API**](https://github.com/hexsyro/diamond-price-api) (latest one)
 
 <img src="assets/divider.svg" width="100%" alt="">
 
